@@ -8,7 +8,7 @@ Step-by-step command-line bioinformatics workflow for aligning paired-end reads 
 
 ## Files in This Repository
 - `Variant_Calling_CLI.sh` — End-to-end shell script covering read retrieval, QC/trimming, BWA alignment, SAMtools BAM processing, GATK duplicate marking/variant calling/selection, and `snpEff` annotation preparation.
-- `.gitignore` — Excludes large sequencing reads, alignments (`.sam`/`.bam`/`.bai`), variant calls (`.vcf`), reference sequences/indexes, and QC files.
+
 
 ## Prerequisites
 - Linux/Bash shell with Conda (`gatk` environment)
